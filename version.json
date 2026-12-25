@@ -3,18 +3,18 @@
  "parts": {
   "fixed": {
    "file": "db/fixed.js",
-   "ver": "86410a392b",
+   "ver": "4f3a3ba357",
    "made": "2026-12-25",
    "size": 214489,
-   "sha256": "afdd8b2706f9f4d03003672db22640081990e3dc3453456d3d3fedcc3c16214e"
+   "sha256": "1f19dfef467b155269745362b40bfe7f90dd742af1577db39f9c45889d77f318"
   },
   "db": {
    "file": "db/db.js",
-   "ver": "ddf1a8af89",
+   "ver": "c42a577c2e",
    "made": "2026-12-25",
-   "key": "07028ccf97",
+   "key": "978467146e",
    "size": 1417385,
-   "sha256": "286f7d8224a13afc72a76709415974e4e1ee64bcb2df2abe4b50baeb4ba898e8"
+   "sha256": "7531d82b464e82e476062b5b4e9e2fe6c005019af8019fe21dd63c8e8216d6a8"
   },
   "img": {
    "file": "db/img.js",

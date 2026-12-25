@@ -13,7 +13,7 @@
 --web 은 그림과 코스 경로를 낱개 파일로 빼서 필요한 것만 받게 한다. 그림 이름은 내용으로 지어서 자료가 바뀌어도 옛 그림이 섞이지 않는다.
 파일 모양을 바꿔 예전 화면이 못 읽게 되면 FMT 를 올린다 (web/core/base.js 의 DB_FMT 도 같이).
 """
-import base64, hashlib, json, os, re, shutil, sys, time
+import base64, gzip, hashlib, json, os, re, shutil, sys, time
 
 FMT = 1
 KST = 9 * 3600
@@ -53,7 +53,11 @@ def pic_id(v):   # 그림을 안에 넣었든 파일로 뺐든 같은 그림이�
 
 def version(name, d):
     if name == 'img': d = {k: {str(i): pic_id(v) for i, v in sorted(x.items(), key=lambda t: str(t[0]))} for k, x in d.items()}
-    return sha(js(json.loads(js(d))).encode())[:10]   # 내용이 같으면 언제 어디서 만들어도 같은 값
+    # 내용이 같으면 언제 어디서 만들어도 같은 값: 항목 순서와 압축 방식(컴퓨터마다 다를 수 있다)은 보지 않는다
+    d = {k: base64.b64decode(v) if isinstance(v, str) and v.startswith('H4sI') else v for k, v in d.items()}
+    d = {k: sha(gzip.decompress(v)) if isinstance(v, bytes) else v for k, v in d.items()}
+    if isinstance(d.get('paths'), dict): d['paths'] = {k: sha(gzip.decompress(base64.b64decode(v))) for k, v in d['paths'].items()}
+    return sha(json.dumps(json.loads(js(d)), ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode())[:10]
 
 
 def put(path, b):   # 쓰다가 멈춰도 쓰던 파일이 깨지지 않게 다 쓴 뒤 바꾼다

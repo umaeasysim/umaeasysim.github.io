@@ -1,0 +1,38 @@
+{
+ "fmt": 1,
+ "ver": "29ed77edc6",
+ "made": "2026-12-25T13:44:09Z",
+ "needs_lite": "1.1.0",
+ "files": [
+  {
+   "file": "race_simulator.html",
+   "url": "app/race_simulator.html",
+   "size": 1809405,
+   "sha256": "b863868ee6f643573305e7144067dde915430b47f4ac0aa0518ec3be6de6f273"
+  },
+  {
+   "file": "db/fixed.js",
+   "url": "app/fixed.js",
+   "size": 8866504,
+   "sha256": "d769ca59db714055137b61035342ff1c478c1b2379c08b1243b992a15223c140"
+  },
+  {
+   "file": "db/rules.json",
+   "url": "app/rules.json",
+   "size": 148417,
+   "sha256": "cbb8c8e15bcf4afc2585f7041b739e8d94c834432bf77462328caee323815544"
+  },
+  {
+   "file": "capture_ocr.js",
+   "url": "capture_ocr.js",
+   "size": 22319749,
+   "sha256": "c51ffef6148b2352c63c37fba258708d806dbab21ff5c8c62017d106488216ee"
+  },
+  {
+   "file": "characters/characters.js",
+   "url": "characters/characters.js",
+   "size": 739,
+   "sha256": "fb554ca99cdf7e38217d853e437149ecbd790896b81c58f219d8ce381ce9c19c"
+  }
+ ]
+}
