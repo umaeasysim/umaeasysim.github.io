@@ -1,0 +1,36 @@
+# 웹 DB 자동 업데이트. 하는 일은 update/update.py 첫머리에 적혀 있다.
+# 끄는 법: update/config.json 의 auto 를 false 로 바꾸거나, 이 저장소의 Actions > 웹 DB 업데이트 > ... > Disable workflow
+name: 웹 DB 업데이트
+on:
+  schedule:            # UTC. 한국 시각은 9시간을 더한다
+    - cron: '13 7 * * *'     # 16:13 매일 한 번
+    - cron: '13 10 * * *'    # 19:13 한국 서버 업데이트 날에만 본다 (아래 두 회차도)
+    - cron: '13 13 * * *'    # 22:13
+    - cron: '13 0 * * *'     # 다음 날 09:13
+  workflow_dispatch:   # Actions 화면의 Run workflow 로 바로 한 번 확인
+permissions:
+  contents: write
+  pages: write
+concurrency: update-db
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - id: up
+        env:
+          SLOT: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '13 7 * * *') && 'daily' || 'extra' }}
+        run: python3 update/update.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - name: 바뀐 것이 있으면 올리기
+        env:
+          TITLE: ${{ steps.up.outputs.title }}
+          DB: ${{ steps.up.outputs.db }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A db version.json update/state.json
+          if git diff --cached --quiet; then echo '올릴 것이 없습니다'; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "${TITLE:-DB}"
+          git push -q
+          # Actions 가 올린 커밋은 Pages 를 저절로 다시 만들지 않아서 직접 부탁한다
+          if [ -n "$DB" ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi

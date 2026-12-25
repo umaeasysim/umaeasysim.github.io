@@ -1,0 +1,27 @@
+{
+ "fmt": 1,
+ "parts": {
+  "fixed": {
+   "file": "db/fixed.js",
+   "ver": "86410a392b",
+   "made": "2026-12-25",
+   "size": 214489,
+   "sha256": "afdd8b2706f9f4d03003672db22640081990e3dc3453456d3d3fedcc3c16214e"
+  },
+  "db": {
+   "file": "db/db.js",
+   "ver": "f4a5df1eee",
+   "made": "2026-12-25",
+   "key": "fd512274f3",
+   "size": 1415230,
+   "sha256": "c70b9caf18a49411e778196b723a289366a101ed8ce2736a9175c0a7007bdcef"
+  },
+  "img": {
+   "file": "db/img.js",
+   "ver": "87839a3334",
+   "made": "2026-12-25",
+   "size": 30818,
+   "sha256": "97d7a766c15f32713763acf828133584bfdec374cd105933c9e429fc3270ea37"
+  }
+ }
+}
