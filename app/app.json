@@ -1,14 +1,14 @@
 {
  "fmt": 1,
- "ver": "29ed77edc6",
- "made": "2026-12-25T13:44:09Z",
+ "ver": "88ff33d58a",
+ "made": "2026-12-27T15:28:30Z",
  "needs_lite": "1.1.0",
  "files": [
   {
    "file": "race_simulator.html",
    "url": "app/race_simulator.html",
-   "size": 1809405,
-   "sha256": "b863868ee6f643573305e7144067dde915430b47f4ac0aa0518ec3be6de6f273"
+   "size": 1947138,
+   "sha256": "4aeff6cc42929572086eaff4e63d9889dbafa063b257dbae570461fce2d64708"
   },
   {
    "file": "db/fixed.js",
