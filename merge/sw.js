@@ -1,5 +1,5 @@
 // 처음 열 때 페이지 파일을 모두 받아 두고, 그 뒤에는 인터넷 없이도 연다.
-const CACHE = 'uma-merge-b9723ee615', FILES = ['./', 'app.js', 'worker.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
+const CACHE = 'uma-merge-6a9792114c', FILES = ['./', 'app.js', 'worker.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('uma-merge-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
