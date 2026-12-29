@@ -32,9 +32,9 @@
  ],
  "changed": "2026-12-29",
  "hashes": {
-  "skills": "dd846bf0",
-  "character-cards": "f0d46734",
-  "support-cards": "27267c46",
+  "skills": "79164a62",
+  "character-cards": "25530cd9",
+  "support-cards": "3276a351",
   "scenarios": "e2336325",
   "training_events - Copy/ssr": "41e0bd0a",
   "training_events - Copy/sr": "ebd4d8ce",
@@ -44,7 +44,7 @@
   "ko/events/champions-meeting": "594719b7",
   "events/league-of-heroes": "68a09f47",
   "ko/events/league-of-heroes": "d482cd88",
-  "ko/foresight/timeline": "73b438f1"
+  "ko/foresight/timeline": "6b7c384a"
  },
  "missing": []
 }
