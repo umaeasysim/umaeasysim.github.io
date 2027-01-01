@@ -10,18 +10,18 @@
   },
   "db": {
    "file": "db/db.js",
-   "ver": "66e7fa544a",
-   "made": "2026-12-29",
-   "key": "6bc569db2d",
-   "size": 1427779,
-   "sha256": "f4120982b3452ff71acd0ad6b50a4c25cf5866ca3d5c88d3ee41ed355d6e6d74"
+   "ver": "57017c919a",
+   "made": "2027-01-02",
+   "key": "0f2646e826",
+   "size": 1433047,
+   "sha256": "551784d28e76f702b302d273a019cd4739be9c383cc3d0257c416c7c18f40588"
   },
   "img": {
    "file": "db/img.js",
-   "ver": "7809ca66ec",
-   "made": "2026-12-29",
-   "size": 30956,
-   "sha256": "790d1690249b6e03b9d90278dfe8953c56743235fad469a45addbe983f4966ef"
+   "ver": "0420c0e1bb",
+   "made": "2027-01-02",
+   "size": 30991,
+   "sha256": "3fcda396c17e9a070d42e4e4c78df14144de6a5ebbfd4ecd53100e0f9e15f7db"
   }
  }
 }

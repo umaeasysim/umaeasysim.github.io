@@ -1,6 +1,5 @@
 {
  "days": [
-  "2026-12-24",
   "2026-12-29",
   "2027-01-08",
   "2027-01-11",
@@ -30,11 +29,11 @@
   "2027-06-25",
   "2027-06-30"
  ],
- "changed": "2026-12-29",
+ "changed": "2027-01-02",
  "hashes": {
-  "skills": "79164a62",
-  "character-cards": "25530cd9",
-  "support-cards": "3276a351",
+  "skills": "3c0509a2",
+  "character-cards": "28747c01",
+  "support-cards": "f3d80a0b",
   "scenarios": "e2336325",
   "training_events - Copy/ssr": "41e0bd0a",
   "training_events - Copy/sr": "ebd4d8ce",
@@ -44,7 +43,7 @@
   "ko/events/champions-meeting": "594719b7",
   "events/league-of-heroes": "68a09f47",
   "ko/events/league-of-heroes": "d482cd88",
-  "ko/foresight/timeline": "6b7c384a"
+  "ko/foresight/timeline": "d88ba7b7"
  },
  "missing": []
 }
